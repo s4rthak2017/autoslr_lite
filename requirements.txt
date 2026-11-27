@@ -1,0 +1,7 @@
+langgraph
+pydantic-ai-slim[google]
+qdrant-client
+fastembed
+httpx
+streamlit
+python-dotenv
